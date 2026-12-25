@@ -1,21 +1,25 @@
-Hello! I'm [**Ashwin** Gopalsamy](https://github.com/ashwingopalsamy/). 
-I build **internet-scale software systems.**
+# Hi, I'm Ashwin.
 
-I focus on **backend development** and **distributed systems**, with an eye for crafting products that make a difference.
+I build payment systems in Go, and I test what AI models actually do.
 
-I've made open-source contributions to [@google](https://github.com/google/uuid), [@github](https://github.com/github/docs), [@postman](https://github.com/postmanlabs/postman-collection), [@gofrs](https://github.com/gofrs/uuid), [@usebruno](https://github.com/usebruno/bruno),[ @conventionalcommit](https://github.com/conventionalcommit).
+I'm a Staff Software Engineer at Pismo, a Visa company, and the founder of [Agvel](https://agvel.org), my independent AI research lab. I'm also studying for an MS in Artificial Intelligence at UT Austin.
 
+**AI research, at [Agvel](https://github.com/agvel-ai)**
 
-I also write at [Substack](https://ashwingopalsamy.substack.com), build open-source at [@ash3in](github.com/ash3in) and occasionally design at [figma](https://www.figma.com/@ashwin2125). 
+- [NotStated](https://agvel.org/research/asked-for-confidence/): ask a model how confident it is, and it can name a country the payment address never states. 17 models tested.
+- [KuralBench](https://agvel.org/benchmarks/kuralbench/): 18,365 questions on the Thirukkural, marked by fixed rules. 11 models tested.
+- [Money conventions](https://agvel.org/benchmarks/money-conventions/): rounding, day count and loan schedules. With code, models got 195 to 199 of 200 right.
 
-Being bilingually proficient in **English & German**, I bring effective collaboration, diverse & meaningful contributions across cross-functional teams & geographies.
+**Tamil**
 
----
+- [Tamil Dictionary Dataset](https://github.com/agvel-ai/tamil-dictionary-dataset): 70,455 words with their meanings, places and origins.
+- [Kongu Tamil Vocabulary](https://github.com/agvel-ai/kongu-tamil-dataset): 482 words of my home dialect.
+- [Thirukkural Tamil Dataset](https://huggingface.co/datasets/ashwingopalsamy/thirukkural-tamil-dataset): all 1,330 kurals, with every source.
+- [Tamilam](https://tamilam.ashwingopalsamy.in): a round, modern typeface for Tamil.
 
-#### 🌍 Interested? Let's connect & discuss: 
+**Open source**
 
-[**linkedin**](https://www.linkedin.com/in/ashwingopalsamy) • [**blog**](https://ashwingopalsamy.substack.com) • [**website**](https://ashwingopalsamy.in) • [**resume**](https://rsm.io/ashwingopalsamy) • [**𝕏**](https://www.x.com/ashwin2125) • [**bsky**](https://bsky.app/profile/ashwingopalsamy.substack.com)
+- Mine: [uuidcheck](https://github.com/ashwingopalsamy/uuidcheck) and [uuidv8](https://github.com/ash3in/uuidv8) for Go, [golang-skills](https://github.com/ashwingopalsamy/golang-skills) for coding agents, and a [Claude Code theme](https://github.com/ashwingopalsamy/claude-code-theme) for VS Code.
+- Merged fixes in [github/gitignore](https://github.com/github/gitignore/pulls?q=is%3Apr+author%3Aashwingopalsamy), [rtk](https://github.com/rtk-ai/rtk/pull/1048), [gofr](https://github.com/gofr-dev/gofr/pulls?q=is%3Apr+author%3Aashwingopalsamy) and [Rattle](https://github.com/rattlelang/rattle/pulls?q=is%3Apr+author%3Aashwingopalsamy).
 
----
-
-[![Ashwin Gopalsamy profile views](https://u8views.com/api/v1/github/profiles/47941624/views/day-week-month-total-count.svg)](https://u8views.com/github/ashwingopalsamy)
+[Website](https://ashwingopalsamy.in) · [Agvel](https://agvel.org) · [Hugging Face](https://huggingface.co/ashwingopalsamy) · [LinkedIn](https://www.linkedin.com/in/ashwingopalsamy) · [X](https://x.com/ashwin2125)
