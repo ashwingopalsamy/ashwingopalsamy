@@ -12,7 +12,7 @@ I'm a Staff Software Engineer at Pismo, a Visa company, and the founder of [Agve
 
 **Tamil**
 
-- [Tamil Dictionary Dataset](https://github.com/agvel-ai/tamil-dictionary-dataset): 70,455 words with their meanings, places and origins.
+- [Tamil Dictionary Dataset](https://github.com/agvel-ai/tamil-dictionary-dataset): 70,476 words with their meanings, places and origins.
 - [Kongu Tamil Vocabulary](https://github.com/agvel-ai/kongu-tamil-dataset): 482 words of my home dialect.
 - [Thirukkural Tamil Dataset](https://huggingface.co/datasets/ashwingopalsamy/thirukkural-tamil-dataset): all 1,330 kurals, with every source.
 - [Tamilam](https://tamilam.ashwingopalsamy.in): a round, modern typeface for Tamil.
